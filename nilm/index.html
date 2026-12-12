@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>One meter. A whole home. | Computational Sustainability Lab</title>
-  <meta name="description" content="Try a simulated household meter and watch Stephen Makonin’s ten-year research retrospective.">
+  <meta name="description" content="Try a simulated household meter, watch Stephen Makonin’s ten-year retrospective and explore the lab’s NILM projects and code.">
   <meta name="author" content="Stephen Makonin">
   <meta name="theme-color" content="#fbf8f2">
   <meta property="og:title" content="One meter. A whole home. | Computational Sustainability Lab">
-  <meta property="og:description" content="Try a simulated household meter and watch Stephen Makonin’s ten-year research retrospective.">
+  <meta property="og:description" content="Try a simulated household meter, watch Stephen Makonin’s ten-year retrospective and explore the lab’s NILM projects and code.">
   <meta property="og:image" content="https://makonin.com/images/stephen-makonin.jpg">
   <link rel="icon" href="../assets/sfu.png">
   <link rel="preload" href="../assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
@@ -78,7 +78,10 @@
           <p class="film-label">10-year retrospective <span>·</span> <time datetime="PT46M16S">46:16</time></p>
           <h2 id="film-title">A Decade of Supervised NILM Research</h2>
           <p>The meter jumps by 1,800 watts. Did someone switch on the kettle? Stephen Makonin looks back at ten years of research into identifying appliances from household electricity readings.</p>
-          <a class="film-source" href="https://youtu.be/S6gnNItOC_Q">Watch on YouTube</a>
+          <div class="resource-links">
+            <a href="https://youtu.be/S6gnNItOC_Q">Watch on YouTube</a>
+            <a href="#projects">Browse NILM projects <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
         <div class="film-media">
           <div class="film-player">
@@ -93,6 +96,53 @@
             <a href="https://youtu.be/S6gnNItOC_Q?t=2677"><time datetime="PT44M37S">44:37</time> Reading a result</a>
           </nav>
         </div>
+      </div>
+    </section>
+    <section id="projects" class="section mist" aria-labelledby="projects-title">
+      <div class="frame" id="software">
+        <div class="section-title">
+          <h2 id="projects-title">NILM projects</h2>
+          <a href="https://github.com/smakonin">Stephen Makonin on GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="project-index">
+          <article>
+            <p class="tag">Real-time disaggregation</p>
+            <h3>SparseNILM</h3>
+            <p>Track which appliances are running with a super-state hidden Markov model and Sparse Viterbi decoding. The piNILM notes show how to run the algorithm on a Raspberry Pi.</p>
+            <a class="card-link" href="https://github.com/smakonin/SparseNILM">Explore SparseNILM <span aria-hidden="true">↗</span></a>
+          </article>
+          <article>
+            <p class="tag">Unsupervised learning</p>
+            <h3>Gaussian-NILM</h3>
+            <p>How much power did an appliance draw, and for how long? This approach models both quantities with Gaussian distributions to identify appliances without labelled training data.</p>
+            <a class="card-link" href="https://github.com/smakonin/Gaussian-NILM">Explore Gaussian-NILM <span aria-hidden="true">↗</span></a>
+          </article>
+          <article>
+            <p class="tag">Optimization</p>
+            <h3>KP-NILM</h3>
+            <p>Find the combination of appliance states that best fits a meter reading. This early Universal NILM prototype treats the search as a multiple-choice knapsack problem.</p>
+            <a class="card-link" href="https://github.com/smakonin/KP-NILM">Explore KP-NILM <span aria-hidden="true">↗</span></a>
+          </article>
+          <article>
+            <p class="tag">Electricity and water</p>
+            <h3>WaterNILM</h3>
+            <p>Estimate how much water a dishwasher uses by matching its electrical activity to whole-home water readings. The Python port has yet to reproduce the published AMPds experiments.</p>
+            <a class="card-link" href="https://github.com/smakonin/WaterNILM">Explore WaterNILM <span aria-hidden="true">↗</span></a>
+          </article>
+          <article>
+            <p class="tag">Performance evaluation</p>
+            <h3>NILM_PerformanceEval</h3>
+            <p>Compare appliance estimates with measured consumption. These functions implement the accuracy metrics Stephen Makonin and Fred Popowich published in <em>Energy Efficiency</em>.</p>
+            <a class="card-link" href="https://github.com/smakonin/NILM_PerformanceEval">Explore the evaluation code <span aria-hidden="true">↗</span></a>
+          </article>
+          <article>
+            <p class="tag">Data preparation</p>
+            <h3>DataWrangle_REDD</h3>
+            <p>Prepare readings from the six homes in the REDD dataset for NILM experiments. The Python importer preserves the original timestamps and gaps in each meter’s record.</p>
+            <a class="card-link" href="https://github.com/smakonin/DataWrangle_REDD">Explore DataWrangle_REDD <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <p class="section-note"><strong>Related projects.</strong> The <a href="https://github.com/smakonin/uDisagg/blob/master/uDisagg.ino">uDisagg Arduino sketch</a> estimates appliance currents from a whole-house reading. <a href="https://github.com/smakonin/eco-vis">eco-vis</a> turns consumption data into ambient displays of leaves and spirals.</p>
       </div>
     </section>
   </main>
