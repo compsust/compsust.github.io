@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One meter. A whole home. | Computational Sustainability Lab</title>
+  <meta name="description" content="Try a simulated household meter and watch Stephen Makonin’s ten-year research retrospective.">
+  <meta name="author" content="Stephen Makonin">
+  <meta name="theme-color" content="#fbf8f2">
+  <meta property="og:title" content="One meter. A whole home. | Computational Sustainability Lab">
+  <meta property="og:description" content="Try a simulated household meter and watch Stephen Makonin’s ten-year research retrospective.">
+  <meta property="og:image" content="https://makonin.com/images/stephen-makonin.jpg">
+  <link rel="icon" href="../assets/sfu.png">
+  <link rel="preload" href="../assets/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/makonin.css">
+  <link rel="stylesheet" href="../assets/inside.css">
+  <script src="../assets/lab.js" defer></script>
+  <link rel="stylesheet" href="retrospective.css">
+  <script src="retrospective.js" defer></script>
+  <link rel="stylesheet" href="house.css">
+  <script defer src="house.js"></script>
+</head>
+<body class="inside route-nilm" id="top">
+  <a class="skip" href="#house">Skip to content</a>
+  <div class="house-page" id="overview">
+    <header class="lab-head frame">
+      <a class="lab-brand" href="../index.html#top" aria-label="Computational Sustainability Lab home">
+        <img src="../assets/sfu.png" alt="SFU" width="100" height="50">
+        <span>Computational Sustainability Lab<small>Simon Fraser University</small></span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="lab-menu" hidden>Menu</button>
+      <nav id="lab-menu" aria-label="Lab navigation">
+        <a href="../index.html#research">Research</a><a href="#overview" aria-current="page">NILM</a><a href="../index.html#people">People</a><a href="../index.html#datasets">Datasets</a><a href="../index.html#publications">Publications</a>
+        <a href="../index.html#contact" class="reach">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <div class="home-stage frame" id="house" tabindex="-1">
+      <div class="home-story">
+        <div id="home-intro">
+          <h1>One meter. <br>A whole<br> <span>home.</span></h1>
+          <p>Can one electricity meter tell when your fridge turns on? Non-intrusive load monitoring (NILM) uses patterns in the total to estimate what each appliance draws.</p>
+          <button type="button" class="open-model" hidden aria-controls="home-controls">Explore the house <span aria-hidden="true">↗</span></button>
+          <noscript><a class="open-model" href="https://makonin.com/nilm/">Read the guide</a></noscript>
+        </div>
+        <section id="home-controls" aria-labelledby="demo-title" hidden>
+          <div class="demo-bar"><h2 id="demo-title" tabindex="-1">Simulated meter</h2><button class="close-model" type="button">Back</button></div>
+          <output id="home-reading" aria-label="Total household power" aria-live="polite" aria-atomic="true">100 W</output>
+          <p>Switch appliances on and off to see what the meter records. Other loads draw a steady 100 W.</p>
+          <div class="switches">
+            <button type="button" data-load="0" aria-pressed="false"><span>Fridge</span><span>160 W</span></button>
+            <button type="button" data-load="1" aria-pressed="false"><span>Washer</span><span>500 W</span></button>
+            <button type="button" data-load="2" aria-pressed="false"><span>EV charger</span><span>7,200 W</span></button>
+          </div>
+          <p class="lesson">NILM works backwards from the total to estimate which appliances are running.</p>
+          <a href="https://makonin.com/nilm/">Read the NILM guide ↗</a>
+        </section>
+      </div>
+      <div class="cutaway">
+        <img src="../assets/house.jpg" alt="Cutaway of a two-storey home with a fridge, a washer and an electric vehicle charger." width="1448" height="1086" fetchpriority="high">
+        <div class="points" hidden>
+          <button type="button" data-load="0" aria-pressed="false" aria-label="Fridge, 160 watts"><span>Fridge</span></button>
+          <button type="button" data-load="1" aria-pressed="false" aria-label="Washer, 500 watts"><span>Washer</span></button>
+          <button type="button" data-load="2" aria-pressed="false" aria-label="EV charger, 7200 watts"><span>EV charger</span></button>
+        </div>
+      </div>
+    </div>
+    <nav class="house-links frame" aria-label="NILM resources">
+      <a href="#retrospective">Watch the 10-year retrospective <span aria-hidden="true">↓</span></a>
+      <a href="https://makonin.com/nilm/">Read Stephen’s NILM guide <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+  <main id="main">
+
+    <section id="retrospective" class="section" aria-labelledby="film-title">
+      <div class="wrap film">
+        <div class="film-intro">
+          <p class="film-label">10-year retrospective <span>·</span> <time datetime="PT46M16S">46:16</time></p>
+          <h2 id="film-title">A Decade of Supervised NILM Research</h2>
+          <p>The meter jumps by 1,800 watts. Did someone switch on the kettle? Stephen Makonin looks back at ten years of research into identifying appliances from household electricity readings.</p>
+          <a class="film-source" href="https://youtu.be/S6gnNItOC_Q">Watch on YouTube</a>
+        </div>
+        <div class="film-media">
+          <div class="film-player">
+            <a class="film-preview" href="https://www.youtube.com/watch?v=S6gnNItOC_Q" aria-label="Play A Decade of Supervised NILM Research, 46 minutes 16 seconds">
+              <img src="https://i.ytimg.com/vi/S6gnNItOC_Q/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+              <svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="currentColor"/><path d="M26 20.5 45 32 26 43.5Z" fill="white"/></svg>
+            </a>
+          </div>
+          <nav aria-label="Selected video chapters" class="film-chapters">
+            <a href="https://youtu.be/S6gnNItOC_Q?t=292"><time datetime="PT4M52S">04:52</time> Meter data</a>
+            <a href="https://youtu.be/S6gnNItOC_Q?t=1251"><time datetime="PT20M51S">20:51</time> One-second readings</a>
+            <a href="https://youtu.be/S6gnNItOC_Q?t=2677"><time datetime="PT44M37S">44:37</time> Reading a result</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="film-end frame"><a href="../index.html#research">Back to lab research</a><a href="#overview">Back to top ↑</a></footer>
+</body>
+</html>

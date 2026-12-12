@@ -1,0 +1,45 @@
+/* Keep the retrospective visible at the start of the guide. */
+.route-nilm #retrospective { padding-block:clamp(2.5rem,4.4vw,5rem) 0; }
+.film {
+  display:grid; grid-template-columns:37% minmax(0,1fr); gap:6%;
+  align-items:start; border-bottom:1px solid var(--line);
+  padding-bottom:clamp(2.5rem,4.4vw,5rem);
+}
+.film-label { color:var(--teal); font-size:.91em; font-weight:650; margin-bottom:.95rem; }
+.film-label span { padding-inline:.24em; }
+.film time { font-variant-numeric:tabular-nums; }
+.inside .film h2 { font-size:clamp(2.45rem,3.62vw,3.85rem); line-height:1.04; text-wrap:balance; }
+.film h2 + p { margin-top:.85rem; font-size:1.05em; line-height:1.55; max-width:51ch; }
+.film-source { display:inline-block; margin-top:1.05rem; font-weight:600; }
+.film-player {
+  aspect-ratio:16/9; position:relative; isolation:isolate; scroll-margin-block:1rem;
+  background:var(--ink) url("../assets/wave.svg") center / 115% 48% no-repeat;
+}
+.film-player iframe, .film-preview, .film-preview img { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.film-preview { display:grid; place-items:center; }
+.film-preview img { object-fit:cover; z-index:-1; }
+.film-preview svg {
+  width:clamp(3.35rem,5vw,5rem); height:auto; color:#00686af5;
+  filter:drop-shadow(0 1px 7px #05192755);
+}
+.film-preview:hover svg, .film-preview:focus-visible svg { color:var(--ink); }
+.film-chapters { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.4rem .85rem; margin-top:.7rem; }
+.film-chapters a { font-size:max(.91em,.94rem); padding:.28em 0; font-weight:530; }
+.inside main .film-chapters a:not(.primary) { text-decoration-color:#86acb2; }
+.film-chapters time { display:block; color:var(--muted); font-size:.91em; margin-bottom:.1rem; }
+#videos .film-return { margin:-.5rem 0 1.7rem; }
+#videos .film-return a { font-weight:580; }
+@media (max-width:60rem) {
+  .film { grid-template-columns:1fr; gap:1.6rem; }
+  .film h2 + p { max-width:69ch; }
+  .inside .film h2 { max-width:26ch; }
+}
+@media (max-width:34rem) {
+  .film-chapters { flex-direction:column; gap:0; }
+  .film-chapters a { padding:.56rem 0; }
+  .film-chapters time { display:inline-block; min-width:3.5rem; }
+}
+@media print {
+  .film { display:block; }
+  .film-media { display:none; }
+}
