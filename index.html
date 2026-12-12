@@ -1,426 +1,177 @@
-<!DOCTYPE HTML>
-<!--
-	Editorial by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Computational Sustainability Lab</title>
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Computational Sustainability Lab | Simon Fraser University</title>
+  <meta name="description" content="Where does our energy go? Explore electricity use in homes, EV charging and open research datasets with the Computational Sustainability Lab at Simon Fraser University.">
+  <meta name="theme-color" content="#071e2a">
+  <meta property="og:title" content="Where does our energy go? | Computational Sustainability Lab">
+  <meta property="og:description" content="Explore a home, follow its electricity use and meet the team at Simon Fraser University.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/sfu.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/newsreader.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/dm-sans.woff2" crossorigin>
+  <link rel="stylesheet" href="assets/lab.css">
+  <script defer src="assets/lab.js"></script>
+</head>
+<body id="top">
+  <a class="jump" href="#intro">Skip to content</a>
+  <main>
+  <div class="coast">
+    <div class="landscape" aria-hidden="true">
+      <img src="assets/inlet.jpg" alt="" width="1672" height="941" fetchpriority="high">
+      <svg viewBox="0 0 1672 941" preserveAspectRatio="xMidYMid slice" fill="none">
+        <g stroke="#a5ffce" stroke-width="1.35" stroke-opacity=".86">
+          <path pathLength="1" class="connection" d="M897 729Q991 572 1128 617 Q1246 523 1345 558 Q1419 439 1535 477"/>
+          <path pathLength="1" class="connection branch" d="M1128 617Q1194 597 1288 746 Q1409 601 1546 664"/>
+        </g>
+        <g fill="#f1fff5" class="light">
+          <circle cx="897" cy="729" r="4"/><circle cx="1128" cy="617" r="4"/><circle cx="1345" cy="558" r="4"/><circle cx="1535" cy="477" r="4"/><circle cx="1288" cy="746" r="4"/><circle cx="1546" cy="664" r="4"/>
+        </g>
+      </svg>
+    </div>
+    <header class="lab-head frame">
+      <a class="lab-brand" href="#top" aria-label="Computational Sustainability Lab home">
+        <img src="assets/sfu.png" alt="SFU" width="100" height="50">
+        <span>Computational Sustainability Lab<small>Simon Fraser University</small></span>
+      </a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="lab-menu" hidden>Menu</button>
+      <nav id="lab-menu" aria-label="Lab navigation">
+        <a href="#research">Research</a><a href="nilm/index.html">NILM</a><a href="#people">People</a><a href="#datasets">Datasets</a><a href="#publications">Publications</a>
+        <a href="#contact" class="reach">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+    <div class="intro frame" id="intro" tabindex="-1">
+      <h1>Where does our <br><em>energy</em> go?</h1>
+      <p>We use data from homes and neighbourhoods to uncover how people use energy and where they can save it.</p>
+      <div class="hero-choices">
+        <a href="#research" class="explore">Explore our research <span aria-hidden="true">→</span></a>
+        <a href="#people" class="byline">Meet the team</a>
+      </div>
+    </div>
+    <div class="bottom-bar frame">
+      <a href="#research" aria-label="Scroll to explore"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><circle cx="18" cy="18" r="16.5"/><path d="M18 11v14m-6-6 6 6 6-6"/></svg>Scroll to explore</a>
+      <span class="rule"></span>
+      <span class="location"><svg width="20" height="23" viewBox="0 0 20 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M18 9q0 4.6-8 13Q2 13.6 2 9a8 8 0 0116 0Z"/><circle cx="10" cy="9" r="2.7"/></svg>British Columbia, Canada</span>
+    </div>
+  </div>
 
-        <meta name="identifier-url" content="http://compsust.fas.sfu.ca" />
-        <meta name="title" content="SFU CompSust" />
-        <meta name="description" content="The Computational Sustainability Lab in Engineering Science at Simon Fraser University" />
-        <meta name="abstract" content="The Computational Sustainability Lab in Engineering Science at Simon Fraser University" />
-        <meta name="keywords" content="Computational Sustainability, NILM, disaggregation, non-intrusive load monitoring" />
-        <meta name="author" content="Stephen Makonin" />
-        <meta name="revisit-after" content="5" />
-        <meta name="language" content="EN" />
-        <meta name="copyright" content="Copyright © 2017 SFU Computational Sustainability Lab." />
-        <meta name="robots" content="All" />
+  <section id="research" class="block frame" aria-labelledby="research-title">
+    <div class="heading"><h2 id="research-title">Our research</h2><a class="text-link" href="#projects">View all projects <span aria-hidden="true">↘</span></a></div>
+    <div class="focus-row">
+      <div>
+        <p class="label">Non-intrusive load monitoring</p>
+        <h3>One meter. <br>A whole home.</h3>
+        <p>When a fridge starts up, your electricity meter records a small jump. What if the washing machine starts at the same time? We develop algorithms that use those overlapping signals to estimate what each appliance consumes.</p>
+        <a class="dark-action" href="nilm/index.html">Explore the house <span aria-hidden="true">↗</span></a>
+        <a class="text-link film-jump" href="nilm/index.html#retrospective">Watch the 10-year retrospective</a>
+      </div>
+      <a class="model" href="nilm/index.html" aria-label="Explore the interactive house on the NILM research page"><img loading="lazy" src="assets/house.jpg" width="1448" height="1086" alt="Model of a home with a refrigerator, washing machine and electric vehicle."></a>
+    </div>
+    <div id="projects" class="projects">
+      <details><summary>Appliance recognition</summary><div><p>Can an algorithm trained on one home identify appliances in another? We test approaches to non-intrusive load monitoring (NILM) against measurements from individual circuits.</p><a class="text-link" href="https://makonin.com/nilm/">Read the NILM guide</a></div></details>
+      <details><summary>Household and community energy</summary><div><p>What happens to a neighbourhood’s evening peak when many families cook dinner at once? Synthoria Township lets researchers follow electricity, gas and water use across 56 simulated homes over three years.</p><a class="text-link" href="https://makonin.com/Synthoria/">Visit Synthoria Township</a></div></details>
+      <details><summary>Electric vehicle charging</summary><div><p>How long does a car occupy a charging space after its battery finishes charging? We compare parking and charging times on SFU’s campuses to study how drivers share the available stations.</p><a class="text-link" href="https://doi.org/10.1109/EPEC65543.2025.11230383">Read the parking study</a></div></details>
+      <details><summary>Environmental sensing</summary><div><p>To see how conditions change inside a greenhouse, researchers need readings from several sensors on a common clock. Our openCollector project brings measurements together and makes them available for analysis.</p><a class="text-link" href="https://github.com/compsust/openCollector">Explore openCollector</a></div></details>
+    </div>
+  </section>
 
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<!--[if lte IE 8]><script src="assets/js/ie/html5shiv.js"></script><![endif]-->
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<!--[if lte IE 9]><link rel="stylesheet" href="assets/css/ie9.css" /><![endif]-->
-		<!--[if lte IE 8]><link rel="stylesheet" href="assets/css/ie8.css" /><![endif]-->
-        <link rel="shortcut icon" type="image/x-icon" href="favicon.png" />
-	</head>
-	<body>
+  <section class="directory" id="people" aria-labelledby="people-title">
+    <div class="block frame">
+      <div class="heading"><h2 id="people-title">People</h2><a class="text-link" href="#contact">Contact the lab <span aria-hidden="true">↘</span></a></div>
+      <h3 class="label">Lab team</h3>
+      <ul class="people">
+      <li>
+        <img src="assets/stephen-makonin.webp" loading="lazy" width="112" height="126" alt="">
+        <div><h4><a href="https://makonin.com/">Stephen Makonin</a></h4>
+        <p>Principal Investigator</p><p>Engineering Science</p></div>
+      </li>
+      <li>
+        <img src="people/bajic.jpg" loading="lazy" width="112" height="126" alt="">
+        <div><h4><a href="https://www.sfu.ca/~ibajic/">Ivan V. Bajić</a></h4>
+        <p>Co-Principal Investigator</p><p>Engineering Science</p></div>
+      </li>
+      <li>
+        <img src="people/vaughan.jpg" loading="lazy" width="112" height="126" alt="">
+        <div><h4><a href="https://www.sfu.ca/fas/schools/engineering-science/faculty/faculty-members/rodney-vaughan.html">Rodney Vaughan</a></h4>
+        <p>Co-Principal Investigator</p><p>Engineering Science</p></div>
+      </li>
+      <li>
+        <img src="people/clapp.jpg" loading="lazy" width="112" height="126" alt="">
+        <div><h4><a href="https://www.sfu.ca/geography/about/our-people/profiles/Alex-Clapp.html">Alex Clapp</a></h4>
+        <p>Associate Investigator</p><p>Geography</p></div>
+      </li>
+      <li>
+        <img src="people/marks.jpg" loading="lazy" width="112" height="126" alt="">
+        <div><h4><a href="https://www.sfu.ca/~lmarks/">Laura U. Marks</a></h4>
+        <p>Associate Investigator</p><p>Contemporary Arts</p></div>
+      </li>
+      <li>
+        <img src="people/graves.jpg" loading="lazy" width="112" height="126" alt="">
+        <div><h4>Kelly Graves</h4>
+        <p>Industry Advisor</p></div>
+      </li>
+      <li>
+        <img src="people/harell.jpg" loading="lazy" width="112" height="126" alt="">
+        <div><h4><a href="https://www.sfu.ca/sports-analytics-group/who-we-are/student-members.html">Alon Harell</a></h4>
+        <p>PhD Student</p><p>Engineering Science</p></div>
+      </li>
+      </ul>
+      <h3 class="label">International collaborators</h3>
+      <ul class="people partners">
+      <li>
+        <img src="people/klemenjak.jpg" loading="lazy" width="112" height="126" alt="">
+        <div><h4><a href="https://www.hslu.ch/de-ch/hochschule-luzern/forschung/projekte/detail/?pid=6711">Christoph Klemenjak</a></h4>
+        <p>Switzerland</p><p>Lucerne University of Applied Sciences and Arts</p></div>
+      </li>
+      <li>
+        <img src="people/buddhahai.jpg" loading="lazy" width="112" height="126" alt="">
+        <div><h4><a href="https://iriedoc.wu.ac.th/support/admin2/researcher/profile.php?rsid=6300000170">Bundit Buddhahai</a></h4>
+        <p>Thailand</p><p>School of Informatics · Walailak University</p></div>
+      </li>
+      </ul>
+    </div>
+  </section>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+  <section id="datasets" class="frame block" aria-labelledby="data-title">
+    <div class="heading"><h2 id="data-title">Open datasets</h2><a class="text-link" href="https://makonin.com/datasets/">Compare datasets <span aria-hidden="true">↗</span></a></div>
+    <div class="data-list">
+      <a href="https://makonin.com/ampds/"><strong>AMPds2</strong><span>Electricity, water and gas</span><span>One home, every minute for two years</span><i aria-hidden="true">↗</i></a>
+      <a href="https://doi.org/10.1109/IEEEDATA.2026.3746420"><strong>R1Hz</strong><span>Residential electricity</span><span>19 channels in a Burnaby duplex, every second</span><i aria-hidden="true">↗</i></a>
+      <a href="https://makonin.com/Synthoria/"><strong>Synthoria Township</strong><span>Simulated community</span><span>56 homes over three years</span><i aria-hidden="true">↗</i></a>
+      <a href="https://doi.org/10.1109/IEEEDATA.2024.3471469"><strong>SFU-EVP</strong><span>EV charging</span><span>Parking and charging times at SFU</span><i aria-hidden="true">↗</i></a>
+      <details><summary>More datasets</summary>
+        <a href="https://doi.org/10.3390/data3010008"><strong>RAE</strong><span>Appliance and circuit data</span><span>Two homes, measured every second</span><i aria-hidden="true">↗</i></a>
+        <a href="https://doi.org/10.1016/j.dib.2019.103744"><strong>HUE</strong><span>Energy and weather</span><span>Hourly electricity use in British Columbia</span><i aria-hidden="true">↗</i></a>
+        <a href="https://doi.org/10.1109/ACCESS.2023.3340131"><strong>EV-CPW</strong><span>Charge profiles and waveforms</span><span>AC charging for 12 vehicles</span><i aria-hidden="true">↗</i></a>
+        <a href="https://makonin.com/TraceGAN2/"><strong>TraceGAN HLST</strong><span>Synthetic appliance loads</span><span>Six scenarios at two sampling rates</span><i aria-hidden="true">↗</i></a>
+      </details>
+    </div>
+  </section>
 
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
+  <section class="publications" id="publications" aria-labelledby="papers-title">
+    <div class="frame block">
+      <div class="heading"><h2 id="papers-title">Selected publications</h2><a class="text-link" href="https://makonin.com/Publications/">All publications <span aria-hidden="true">↗</span></a></div>
+      <ol class="papers">
+        <li><a href="https://doi.org/10.1109/IEEEDATA.2026.3746420"><time>2026</time><span>Descriptor: The Residential 1 Hz Energy Dataset (R1Hz)<cite>IEEE Data Descriptions</cite></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://doi.org/10.1109/ICTC71249.2026.11797356"><time>2026</time><span>openCollector: An Open-Source Edge-to-Cloud Platform for Environmental Sensor Data<cite>IEEE ICTC</cite></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://doi.org/10.1109/ACCESS.2026.3666653"><time>2026</time><span>Adaptive Integration of Steady-State Change Features for Enhanced Multi-Label Energy Disaggregation<cite>IEEE Access</cite></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://doi.org/10.1109/EPEC65543.2025.11230383"><time>2025</time><span>Identifying EV Bad Behaviour: The Parking Lot Usage Efficiency (PLUE) Metric<cite>IEEE EPEC</cite></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://doi.org/10.1109/TSG.2021.3078695"><time>2021</time><span>TraceGAN: Synthesizing Appliance Power Signatures Using Generative Adversarial Networks<cite>IEEE Transactions on Smart Grid</cite></span><i aria-hidden="true">↗</i></a></li>
+      </ol>
+    </div>
+  </section>
+  </main>
 
-							<!-- Header -->
-								<header id="header">
-									<a href="index.html" class="logo"><img src="images/sfu.png" style="width:50px;height:25px;" alt="Simon Fraser University" />&nbsp;<strong>Computational Sustainability Lab</strong>, Engineering Science</a>
-									<ul class="icons">
-										<li><a href="https://twitter.com/compsustlab" class="icon fa-twitter"><span class="label">Twitter</span></a></li>
-										<li><a href="https://github.com/compsust" class="icon fa-github"><span class="label">GitHub</span></a></li>
-                                        <li><a href="https://www.youtube.com/channel/UCecjiFeSLD7-2FIWlD3hkJw" class="icon fa-youtube"><span class="label">YouTube</span></a></li>
-									</ul>
-								</header>
-
-							<!-- Banner -->
-								<section id="banner">
-									<div class="content">
-										<header>
-											<h1>Computational Sustainability</h1>
-											<p>Environment, Economy &amp; Society</p>
-										</header>
-										<p>Computational sustainability tries to balance the needs of the environment, the economy, and society to solve sustainability problems using computational methods such as algorithms. Our lab is particularly interested in solving climate change and the energy crisis through the theme of conservation and habitual change. To this end, we work with both academic and industry partners to develop and commercialize our discoveries and solutions.</p>
-                                        <p>If we do not provide way to mitigate climate change and to decrease our ever-growing energy demands, we will leave a legacy of neglect that will negatively impact our children and future generations to inhabit this great planet, Earth.</p>
-                                        <blockquote>&ldquo;I have lived in the province of British Columbia (Canada) all my life. I grew up in Glade outside Castlegar. When I was young, I was surrounded by mountains, forests, creeks, and rivers. I explored them during the hot summer days and even during the cold of winter. My growing up with nature has shaped my passion and motivated my research into computational sustainability.&rdquo;
-                                        <span>&mdash; Dr. Stephen Makonin, Lab Principal Investigator</span>
-									</div>
-									<span class="image fit">
-										<img style="height:auto" src="images/logo.jpg" alt="Computational Sustainability Lab" />
-									</span>
-								</section>
-
-							<!-- Section -->
-								<section>
-									<header class="major">
-										<h2>Lab Projects</h2>
-									</header>
-                                    <div>
-                                        <p>Our goal is to work with our SFU departments and external partners to help understand what computation tools are available and how computation can be used to solve difficult suitability problems. We apply and invent new machine learning and statistical signal processing algorithms to the many different aspects of computational sustainability. Here are some of our current projects.</p>
-                                    </div>
-									<div class="features">
-										<article>
-											<span class="icon fa-plug"></span>
-											<div class="content">
-												<h3>Non-Intrusive Load Monitoring (NILM)</h3>
-												<p>Use a smart meter for a house, building, microgrid, etc., to infer and track the performance of appliances and loads; thus, helping to create a smart energy efficient environment.</p>
-											</div>
-										</article>
-										<article>
-											<span class="icon fa-database"></span>
-											<div class="content">
-												<h3>Data Engineering &amp; Data Collection</h3>
-												<p>Collect data and publish publicly available datasets that are used to test machine learning systems that attempt to solve sustainability problems.<br/><br/></p>
-											</div>
-										</article>
-                                        <article>
-											<span class="icon fa-share-alt"></span>
-											<div class="content">
-												<h3>Community Power &amp; Smart Grid</h3>
-												<p>Investigating how communities can become self-reliant by generating and sharing power using new information and communication technologies (ICT).<br/><br/></p>
-											</div>
-										</article>
-                                        <article>
-											<span class="icon fa-bar-chart"></span>
-											<div class="content">
-												<h3>Personal Carbon Tracking</h3>
-												<p>Create a ubiquitous computing platform that communities can use to track their carbon output and collectively reduce their carbon footprint.<br/><br/></p>
-											</div>
-										</article>
-									</div>
-								</section>
-
-							<!-- Section -->
-								<section>
-									<header class="major">
-										<h2>Lab Members</h2>
-									</header>
-									<div class="main">
-										<h3>FACULTY &amp; ADVISORS</h3>
-                                        <div class="row">
-
-                                            <div class="4u 12u$(small)">
-    											<a href="http://www.sfu.ca/~smakonin/" class="image left"><img src="images/makonin.jpg" alt="Stephen Makonin" /></a>
-    											<h3><a href="http://www.sfu.ca/~smakonin/">Stephen Makonin</a></h3>
-    											<p>Faculty Member<br/>Principal Investigator (PI)<br/>Engineering Science</p>
-                                            </div>
-
-                                            <div class="4u 12u$(small)">
-    											<a href="http://www.sfu.ca/~iBajic/" class="image left"><img src="images/bajic.jpg" alt="Ivan V. Bajic" /></a>
-    											<h3><a href="http://www.sfu.ca/~iBajic/">Ivan V. Baji&#263;</a></h3>
-    											<p>Faculty Member<br/>co-PI<br/>Engineering Science</p>
-                                            </div>
-
-											<div class="4u 12u$(small)">
-    											<a href="http://www.sfu.ca/engineering/faculty-and-staff/faculty/rodney_vaughan.html" class="image left"><img src="images/vaughan.jpg" alt="Rodney Vaughan" /></a>
-    											<h3><a href="http://www.sfu.ca/engineering/faculty-and-staff/faculty/rodney_vaughan.html">Rodney Vaughan</a></h3>
-    											<p>Faculty Member<br/>co-PI<br/>Engineering Science</p>
-                                            </div>
-
-
-                                            <div class="4u 12u$(small)">
-    											<a href="https://www.sfu.ca/geography/people/profiles/alex-clapp.html" class="image left"><img src="images/clapp.jpg" alt="Alex Clapp" /></a>
-    											<h3><a href="https://www.sfu.ca/geography/people/profiles/alex-clapp.html">Alex Clapp</a></h3>
-    											<p>Faculty Member<br/>Associate Investigator<br/>Geography</p>
-                                            </div>
-
-											<div class="4u 12u$(small)">
-    											<a href="http://www.sfu.ca/~lmarks" class="image left"><img src="images/marks.jpg" alt="Laura U. Marks" /></a>
-    											<h3><a href="http://www.sfu.ca/~lmarks">Laura U. Marks</a></h3>
-    											<p>Faculty Member<br/>Associate Investigator<br/>Contemporary Arts</p>
-                                            </div>
-
-											<div class="4u 12u$(small)">
-    											<a href="#" class="image left"><img src="images/graves.jpg" alt="Kelly Graves" /></a>
-    											<h3>Kelly Graves</h3>
-    											<p>External Member<br/>Industry Advisor</p>
-                                            </div>
-
-										</div>
-										<h6>&nbsp;</h6>
-										<h3>HQP (STUDENTS &amp; POSTDOCS)</h3>
-										<div class="row">
-
-
-											<div class="4u 12u$(small)">
-    											<a href="#" class="image left"><img src="images/bhotto.jpg" alt="Md. Zulfiquar Ali Bhotto" /></a>
-    											<h3>Md. Zulfiquar Ali Bhotto</h3>
-    											<p>Postdoctoral Fellow<br/>Researcher<br/>Engineering Science</p>
-                                            </div>
-
-											<div class="4u 12u$(small)">
-    											<a href="#" class="image left"><img src="images/rodriguez-silva.jpg" alt="Alejandro Rodriguez-Silva" /></a>
-    											<h3>Alejandro Rodriguez-Silva</h3>
-    											<p>PhD Candidate<br/>Researcher<br/>Engineering Science</p>
-                                            </div>
-                                            <div class="4u 12u$(small)">
-    											<a href="#" class="image left"><img src="images/jones.jpg" alt="Richard Jones" /></a>
-    											<h3>Richard Jones</h3>
-    											<p>MASc Candidate<br/>Researcher<br/>Engineering Science</p>
-                                            </div>
-											<div class="4u 12u$(small)">
-    											<a href="#" class="image left"><img src="images/harell.jpg" alt="Alon Harell" /></a>
-    											<h3>Alon Harell</h3>
-    											<p>MASc Candidate<br/>Researcher<br/>Engineering Science</p>
-                                            </div>
-
-
-											<div class="4u 12u$(small)">
-    											<a href="#" class="image left"><img src="images/dinesh.jpg" alt="Chinthaka Dinesh" /></a>
-    											<h3>Chinthaka Dinesh</h3>
-    											<p>PhD Candidate<br/>Associate Researcher<br/>Engineering Science</p>
-                                            </div>
-											<div class="4u 12u$(small)">
-    											<a href="#" class="image left"><img src="images/hynes.jpg" alt="Chris Hynes" /></a>
-    											<h3>Chris Hynes</h3>
-    											<p>PhD Candidate<br/>Associate Researcher<br/>Engineering Science</p>
-                                            </div>
-
-
-										</div>
-										<h6>&nbsp;</h6>
-										<h3>VISITING SCHOLARS</h3>
-										<div class="row">
-
-                                            <div class="4u 12u$(small)">
-    											<a href="#" class="image left"><img src="images/klemenjak.jpg" alt="Christoph Klemenjak" /></a>
-    											<h3>Christoph Klemenjak</h3>
-    											<p>Visiting PhD Scholar<br/>University of Klagenfurt<br/>Austria</p>
-                                            </div>
-                                            <div class="4u 12u$(small)">
-    											<a href="#" class="image left"><img src="images/murray.jpg" alt="David Murray" /></a>
-    											<h3>David Murray</h3>
-    											<p>Visiting PhD Scholar<br/>University of Strathclyde<br/>United Kingdom</p>
-                                            </div>
-                                            <div class="4u 12u$(small)">
-    											<a href="#" class="image left"><img src="images/buddhahai.jpg" alt="Bundit Buddhahai" /></a>
-    											<h3>Bundit Buddhahai</h3>
-    											<p>Visiting PhD Scholar<br/>King Mongkut's University of Technology Thonburi: KMUTT<br/>Thailand</p>
-                                            </div>
-
-                                            <div class="4u 12u$(small)">
-    											<a href="#" class="image left"><img src="images/singh.jpg" alt="Shikha Singh" /></a>
-    											<h3>Shikha Singh</h3>
-    											<p>Visiting PhD Scholar<br/>Indraprastha Institute of Information Technology (IIIT), Delhi<br/>India</p>
-                                            </div>
-                                            <div class="4u 12u$(small)">
-    											<a href="#" class="image left"><img src="images/gaur.jpg" alt="Megha Gaur" /></a>
-    											<h3>Megha Gaur</h3>
-    											<p>Visiting PhD Scholar<br/>Indraprastha Institute of Information Technology (IIIT), Delhi<br/>India</p>
-                                            </div>
-
-                                        </div>
-									</div>
-								</section>
-
-                                <!-- Section -->
-    								<section>
-    									<header class="major">
-    										<h2>Select Publications</h2>
-    									</header>
-    									<div class="main">
-											<h3>BOOKS</h3>
-
-											<ol>
-                                                <li>
-                                                    Fernando Pacheco-Torgal, Erik Rasmussen, Claes-G&ouml;ran Granqvist, Volodymyr Ivanov, Arturas Kaklauskas, Stephen Makonin (editors).
-                                                    <strong><a href="https://doi.org/10.1016/C2014-0-04828-9">Start-Up Creation: The Smart Eco-Efficient Built Environment</a></strong>.
-                                                    Woodhead Publishing/Elsevier, ISBN: 978-0-08-100546-0, 2016.
-                                                </li>
-                                            </ol>
-
-											<h6>&nbsp;</h6>
-											<h3>JOURNAL ARTICLES (PEER REVIEWED)</h3>
-
-											<ol>
-												<li>
-                                                    Stephen Makonin.
-                                                    <a href="https://doi.org/10.1016/j.dib.2019.103744">HUE: The Hourly Usage of Energy Dataset for Buildings in British Columbia</a>.
-                                                    <strong>Data in Brief</strong>, vol. 23, no. 103744 , pp. 1-4 (2019).
-                                                </li>
-												<li>
-                                                    Megha Gaur, Stephen Makonin, Ivan V. Baji&#263;, Angshul Majumdar.
-                                                    <a href="https://doi.org/10.1109/ACCESS.2019.2915641">Performance evaluation of techniques for identifying abnormal energy consumption in buildings</a>.
-                                                    <strong>IEEE Access</strong>, vol. 7, no. 103744 , pp. 62721–62733 (2019).
-                                                </li>
-												<li>
-													Chinthaka Dinesh, Stephen Makonin, Ivan V. Baji&#263;.
-													<a href="https://doi.org/10.1109/TCSII.2019.2891704">Residential Power Forecasting Using Load Identification and Graph Spectral Clustering</a>.
-													<strong>IEEE Transactions on Circuits and Systems II: Express Briefs</strong>, vol. 66, no. 11 , pp. 1900-1904 (2019).
-												</li>
-												<li>
-                                                    Stephen Makonin, Z. Jane Wang, Chris Tumpach.
-                                                    <a href="http://dx.doi.org/10.3390/data3010008">RAE: The Rainforest Automation Energy Dataset for Smart Grid Meter Data Analysis</a>.
-                                                    <strong>Data</strong>, vol. 3, no. 1 , pp. 1-9 (2018).
-                                                </li>
-                                                <li>
-                                                    Stephen Makonin, Bradley Ellert, Ivan V. Baji&#263;, Fred Popowich.
-                                                    <a href="http://dx.doi.org/10.1038/sdata.2016.37">Electricity, water, and natural gas consumption of a residential house in Canada from 2012 to 2014</a>.
-                                                    <strong>Scientific Data</strong>, vol. 3, no. 160037 , pp. 1-12 (2016).
-                                                </li>
-                                                <li>
-                                                    Md. Zulfiquar Ali Bhotto, Stephen Makonin, Ivan V. Baji&#263;.
-                                                    <a href="http://dx.doi.org/10.1109/TCSII.2016.2603479">Load disaggregation based on aided linear integer programming</a>.
-                                                    <strong>IEEE Transactions on Circuits and Systems II: Express Briefs</strong>, vol. 64, no. 7, pp. 792-796 (2016).
-                                                </li>
-                                                <li>
-                                                    Stephen Makonin, Fred Popowich, Ivan V. Baji&#263;, Bob Gill, Lyn Bartram.
-                                                    <a href="http://dx.doi.org/10.1109/TSG.2015.2494592">Exploiting HMM Sparsity to Perform Online Real-Time Nonintrusive Load Monitoring</a>.
-                                                    <strong>IEEE Transactions on Smart Grid</strong>, vol. 7, no. 6, pp. 2575-2585 (2015).
-                                                </li>
-                                                <li>
-                                                    Stephen Makonin, Fred Popowich.
-                                                    <a href="http://dx.doi.org/10.1007/s12053-014-9306-2">Nonintrusive Load Monitoring (NILM) Performance Evaluation</a>.
-                                                    <strong>Energy Efficiency</strong>, vol. 8, no. 4, pp. 809–814 (2015).
-                                                </li>
-                                                <li>
-                                                    Stephen Makonin, Lyn Bartram, Fred Popowich.
-                                                    <a href="http://dx.doi.org/10.1109/MPRV.2012.58">A Smarter Smart Home: Case Studies of Ambient Intelligence</a>.
-                                                    <strong>IEEE Pervasive Computing</strong>, vol. 12, no. 1, pp. 58–66 (2013).
-                                                </li>
-                                            </ol>
-
-
-
-											<h6>&nbsp;</h6>
-											<h3>CONFERENCE PROCEEDINGS (PEER REVIEWED)</h3>
-
-                                            <ol>
-												<li>
-                                                    Richard Jones, Alejandro Rodriguez-Silva, Stephen Makonin.
-                                                    <a href="http://makonin.com/doc/ISGT-NA_2020a.pdf">Increasing the Accuracy and Speed of Universal Non- Intrusive Load Monitoring (UNILM) Using a Novel Real-Time Steady-State Block Filter</a>.
-                                                    <em>Proceedings of the 11th Conference on Innovative Smart Grid Technologies (ISGT)</em>, Washington DC, USA, February 2020.
-                                                </li>
-												<li>
-                                                    Christoph Klemenjak, Stephen Makonin, Wilfried Elmenreich.
-                                                    <a href="http://makonin.com/doc/ISGT-NA_2020b.pdf">Towards Comparability in Non-Intrusive Load Monitoring: On Data and Performance Evaluation</a>.
-                                                    <em>Proceedings of the 11th Conference on Innovative Smart Grid Technologies (ISGT)</em>, Washington DC, USA, February 2020.
-                                                </li>
-												<li>
-                                                    Alejandro Rodriguez-Silva, Stephen Makonin.
-                                                    <a href="https://doi.org/10.1109/APPEEC45492.2019.8994618">Universal Non-Intrusive Load Monitoring (UNILM) Using Filter Pipelines, Probabilistic Knapsack, and Labelled Partition Maps</a>.
-                                                    <em>Proceedings of the 11th IEEE PES Asia-Pacific Power and Energy Engineering Conference 2019 (APPEEC)</em>, Macau, China, December 2019.
-                                                </li>
-												<li>
-                                                    Christoph Klemenjak, Andreas Reinhardt, Lucas Pereira, Stephen Makonin, Mario Berg&eacute;s, Wilfried Elmenreich.
-                                                    <a href="https://doi.org/10.1145/3360322.3360867">Electricity Consumption Data Sets: Pitfalls and Opportunities</a>.
-                                                    <em>Proceedings of the 6th ACM International Conference on Systems for Energy-Efficient Built Environments, Cities, and Transportation (BuildSys)</em>, New York, USA, November 2019.
-                                                </li>
-												<li>
-                                                    Laura Guzman, Stephen Makonin, Roger Alex Clapp.
-                                                    <a href="http://doi.acm.org/10.1145/3313294.3313385">CarbonKit: Designing A Personal Carbon Tracking Platform</a>.
-                                                    <em>Proceedings of SocialSense ’19: Fourth International Workshop on Social Sensing</em>, Montr&eacute;al, Canada, April 2019.
-                                                </li>
-												<li>
-                                                    Alon Harell, Stephen Makonin, Ivan V. Baji&#263;.
-                                                    <a href="https://doi.org/10.1109/ICASSP.2019.8682543">WaveNILM: A Causal Neural Network for Power Disaggregation from the Complex Power Signal</a>.
-                                                    <em>Proceedings of the 44th International Conference on Acoustics, Speech, and Signal Processing (ICASSP)</em>, Brighton, United Kingdom, May 2019.
-                                                </li>
-                                                <li>
-                                                    Chinthaka Dinesh, Stephen Makonin, Ivan V. Baji&#263;.
-                                                    <a href="https://doi.org/10.1109/GlobalSIP.2017.8309133">Incorporating Time-Of-Day Usage Patterns Into Non-Intrusive Load Monitoring</a>.
-                                                    <em>Proceedings of the 5th IEEE Global Conference on Signal and Information Processing (GlobalSIP)</em>, Montr&eacute;al, Canada, November 2017.
-                                                </li>
-												<li>
-                                                    Bradley Ellert, Stephen Makonin, Fred Popowich.
-                                                    <a href="http://dx.doi.org/10.1007/978-3-319-33681-7_38">Appliance Water Disaggregation via Non-Intrusive Load Monitoring (NILM)</a>.
-                                                    <em>Proceedings of the EAI International Conference on Big Data and Analytics for Smart Cities (BigDASC)</em>, Toronto, Canada, October 2015.
-                                                </li>
-												<li>
-                                                    Stephen Makonin, Laura Guzman Flores, Robyn Gill, Roger Alex Clapp, Lyn Bartram, Bob Gill.
-                                                    <a href="http://dx.doi.org/10.1109/IHTC.2014.7147535">A Consumer Bill of Rights for Energy Conservation</a>.
-                                                    <em>Proceedings of the IEEE Canada International Humanitarian Technology Conference (IHTC)</em>, Montr&eacute;al, Canada, June 2014.
-                                                </li>
-                                            </ol>
-
-                                        </div>
-    								</section>
-
-                                <!-- Section -->
-    								<section>
-    									<header class="major">
-    										<h2>Funding Sponsors &amp; Research Partners</h2>
-    									</header>
-    									<div class="main">
-                                            <div class="row">
-
-												<div class="4u 12u$(small)">
-        											<a href="https://www.awesense.com" class="image"><img style="width: 50%" src="images/awesense.png" alt="Awesense Wireless Inc." /></a>
-                                                </div>
-
-												<div class="4u 12u$(small)">
-        											<a href="https://www.bchydro.com" class="image"><img style="width: 50%" src="images/bchydro.png" alt="BC Hydro" /></a>
-                                                </div>
-
-												<div class="4u 12u$(small)">
-        											<a href="http://ic-impacts.com" class="image"><img style="width: 50%" src="images/ic-impacts.png" alt="IC-IMPACTS" /></a>
-                                                </div>
-
-												<div class="4u 12u$(small)">
-        											<a href="https://meridian.cs.dal.ca" class="image"><img style="width: 50%" src="images/meridian.png" alt="MERIDIAN CFI Project" /></a>
-                                                </div>
-
-												<div class="4u 12u$(small)">
-        											<a href="http://www.nserc-crsng.gc.ca" class="image"><img style="width: 50%" src="images/nserc.png" alt="NSERC" /></a>
-                                                </div>
-
-												<div class="4u 12u$(small)">
-        											<a href="https://rainforestautomation.com" class="image"><img style="width: 50%" src="images/rainforest.png" alt="Rainforest Automation, Inc." /></a>
-                                                </div>
-
-												<div class="4u 12u$(small)">
-        											<a href="https://www.sshrc-crsh.gc.ca" class="image"><img style="width: 50%" src="images/sshrc.png" alt="SSHRC" /></a>
-                                                </div>
-
-                                            </div>
-                                        </div>
-    								</section>
-
-                                    <hr/>
-                                    <footer id="footer">
-                                        <p class="copyright">Copyright © 2017-2020 SFU Computational Sustainability Lab. All rights reserved.</p>
-                                    </footer>
-						</div>
-					</div>
-			</div>
-    		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/skel.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<!--[if lte IE 8]><script src="assets/js/ie/respond.min.js"></script><![endif]-->
-			<script src="assets/js/main.js"></script>
-
-            <!-- Start of StatCounter Code for Default Guide -->
-            <script type="text/javascript">
-            //<![CDATA[
-            var sc_project=11430455;
-            var sc_invisible=1;
-            var sc_security="66ed27da";
-            var scJsHost = (("https:" == document.location.protocol) ?
-            "https://secure." : "http://www.");
-            document.write("<sc"+"ript type='text/javascript' src='" +
-            scJsHost+
-            "statcounter.com/counter/counter_xhtml.js'></"+"script>");
-            //]]>
-            </script>
-            <noscript><div class="statcounter"><a title="free web stats"
-            href="http://statcounter.com/" class="statcounter"><img
-            class="statcounter"
-            src="//c.statcounter.com/11430455/0/66ed27da/1/" alt="free
-            web stats" /></a></div></noscript>
-            <!-- End of StatCounter Code for Default Guide -->
-	</body>
+  <footer id="contact">
+    <div class="frame">
+      <div class="invitation">
+        <div><p class="label">Contact the lab</p><h2>Work with us</h2><a class="email" href="mailto:smakonin@sfu.ca">smakonin@sfu.ca</a></div>
+        <div class="address"><strong>Computational Sustainability Lab</strong><br>School of Engineering Science<br>Simon Fraser University<br>Burnaby, British Columbia, Canada</div>
+      </div>
+      <div class="end"><a href="https://github.com/compsust">GitHub</a><a href="https://www.youtube.com/channel/UCecjiFeSLD7-2FIWlD3hkJw">YouTube</a><a href="https://makonin.com/">Stephen Makonin</a><a href="#top">Back to top ↑</a></div>
+    </div>
+  </footer>
+</body>
 </html>
